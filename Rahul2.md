@@ -5,7 +5,7 @@
    |Design Objectives| Weights| Concept1|Concept2|Concept3|Concept4|
 |----------------|-------|--------|--------|--------|--------|
 |Asthetics|6|0|+|+|Datum|
-|Coast|7|-1|+|0|Datum|
+|Coast|7|-|+|0|Datum|
 |Installation |7|+|-|0|Datum|
 |Safety|7|+|-|0|Datum|
 |Ease of use|3|+|0|+|Datum|

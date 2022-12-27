@@ -4,14 +4,14 @@
     
    |Design Objectives| Weights| Concept1|Concept2|Concept3|Concept4|
 |----------------|-------|--------|--------|--------|--------|
-|Asthetics|6|0|+|+|Datum|
-|Coast|7|-|+|0|Datum|
-|Installation |7|+|-|0|Datum|
-|Safety|7|+|-|0|Datum|
-|Ease of use|3|+|0|+|Datum|
-|Maintainance|3|-|-|-|Datum|
-|Score(+)|  |13|13|9|Datum|
-|Score(-)|  |3|-1|6|Datum|
-|Total|   |3|-1|6|Datum|
+|Asthetics|6|Datum|+|0|+|
+|Coast|7|Datum|+|-|0|
+|Installation |7|Datum|-|+|0|
+|Safety|7|Datum|-|+|0|
+|Ease of use|3|Datum|0|+|+|
+|Maintainance|3|Datum|-|-|-|
+|Score(+)|  |Datum|13|13|6|
+|Score(-)|  |Datum|-1|3|6|
+|Total|   |Datum|-1|3|6|
 
    
